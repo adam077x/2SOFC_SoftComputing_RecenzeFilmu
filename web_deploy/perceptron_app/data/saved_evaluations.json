@@ -1,0 +1,286 @@
+[
+    {
+        "contributions": [
+            {
+                "weight": -0.0598,
+                "word": "často"
+            },
+            {
+                "weight": -0.5543,
+                "word": "ale"
+            },
+            {
+                "weight": 0.267,
+                "word": "film"
+            },
+            {
+                "weight": 0.4228,
+                "word": "by"
+            },
+            {
+                "weight": 0.0358,
+                "word": "mohl"
+            },
+            {
+                "weight": 0.0611,
+                "word": "cesta"
+            },
+            {
+                "weight": -0.1255,
+                "word": "především"
+            },
+            {
+                "weight": 0.1713,
+                "word": "hudba"
+            },
+            {
+                "weight": 0.1745,
+                "word": "zápletka"
+            },
+            {
+                "weight": -0.0394,
+                "word": "možná"
+            },
+            {
+                "weight": -0.154,
+                "word": "originální"
+            },
+            {
+                "weight": -0.5543,
+                "word": "ale"
+            },
+            {
+                "weight": -0.101,
+                "word": "největší"
+            },
+            {
+                "weight": 0.0511,
+                "word": "věci"
+            },
+            {
+                "weight": -0.1176,
+                "word": "nemůže"
+            }
+        ],
+        "raw_score": -0.5562,
+        "sentiment": "Negativní",
+        "text": "Kriminální seriály jsou u nás často k smíchu, ale film by mohl být cesta. Těšitel má řemeslo v ruce pevněji než řada zkušenějších kolegů. Především hudba je pak trefou do černého a perfektně buduje atmosféru. Zápletka je možná originální, ale když je vrahem největší zlatíčko z celého castu, tak to z podstaty věci prostě nemůže být přesvědčivé.",
+        "threshold": 0,
+        "user_comment": "3 hvězdy od recenzenta.",
+        "date": "2026-05-05T19:23:25.801Z"
+    },
+    {
+        "contributions": [
+            {
+                "weight": 0.4472,
+                "word": "skutečných"
+            },
+            {
+                "weight": -0.5752,
+                "word": "většinou"
+            },
+            {
+                "weight": 0.0522,
+                "word": "různých"
+            },
+            {
+                "weight": 0.467,
+                "word": "jedna"
+            },
+            {
+                "weight": -0.0584,
+                "word": "příběh"
+            },
+            {
+                "weight": -0.0029,
+                "word": "kdysi"
+            },
+            {
+                "weight": 0.4546,
+                "word": "dost"
+            },
+            {
+                "weight": -0.4921,
+                "word": "proto"
+            },
+            {
+                "weight": 1.5048,
+                "word": "film"
+            },
+            {
+                "weight": 0.578,
+                "word": "zároveň"
+            },
+            {
+                "weight": 0.048,
+                "word": "stal"
+            },
+            {
+                "weight": -1.4155,
+                "word": "mě"
+            },
+            {
+                "weight": -0.5342,
+                "word": "naprosto"
+            },
+            {
+                "weight": -0.0406,
+                "word": "osobnosti"
+            },
+            {
+                "weight": -0.4243,
+                "word": "vlastní"
+            },
+            {
+                "weight": 0.015,
+                "word": "oči"
+            },
+            {
+                "weight": 0.5519,
+                "word": "skvělý"
+            },
+            {
+                "weight": 1.5048,
+                "word": "film"
+            }
+        ],
+        "raw_score": 1.6031,
+        "sentiment": "Pozitivní",
+        "text": "Ron Howard je specialista na příběhy skutečných (většinou i žijících) legend z různých oborů. Od kosmonautů, přes matematika, boxera a žurnalistu se propracoval až k pilotovi formule jedna. Pilotovi, jehož příběh jsem kdysi sledoval a prožíval dost intenzivně. Proto jsem se na film těšil a zároveň jsem se trošku bál, co s tím vším Howard provede. ... Obavy byly rozptýleny téměž stroprocentně. Daniel Brühl Nikiho Laudu nehrál, on se jím stal. A Ron Howard mě dokázal vrátit v čase a umožnil mi osudy naprosto vyjímečné osobnosti motorsportu prožívat na vlastní oči. Skvělý film.",
+        "threshold": 0.2,
+        "user_comment": "Na csfd 5 hvězd.",
+        "date": "2026-05-05T18:56:01.235Z"
+    },
+    {
+        "contributions": [
+            {
+                "weight": -0.0584,
+                "word": "příběh"
+            },
+            {
+                "weight": 0.0512,
+                "word": "snad"
+            },
+            {
+                "weight": 0.5936,
+                "word": "příliš"
+            },
+            {
+                "weight": 0.048,
+                "word": "stal"
+            },
+            {
+                "weight": -0.9622,
+                "word": "vážně"
+            },
+            {
+                "weight": 0.048,
+                "word": "stal"
+            },
+            {
+                "weight": 0.9387,
+                "word": "dokonale"
+            },
+            {
+                "weight": -0.0206,
+                "word": "přesto"
+            },
+            {
+                "weight": 0.5069,
+                "word": "chladným"
+            },
+            {
+                "weight": -1.0653,
+                "word": "diváků"
+            },
+            {
+                "weight": -1.0759,
+                "word": "některé"
+            },
+            {
+                "weight": -0.4913,
+                "word": "včetně"
+            },
+            {
+                "weight": -1.4155,
+                "word": "mě"
+            },
+            {
+                "weight": 0.4548,
+                "word": "což"
+            },
+            {
+                "weight": -1.4155,
+                "word": "mě"
+            },
+            {
+                "weight": 0.0271,
+                "word": "pádem"
+            },
+            {
+                "weight": -1.0744,
+                "word": "bohužel"
+            }
+        ],
+        "raw_score": -5.3879,
+        "sentiment": "Negativní",
+        "text": "Příběh už snad příliš neuvěřitelný než aby se stal, se vážně stal. A zfilmován byl řemeslně dokonale, přesto jsem zůstal emocionálně chladným. Spoustu diváků vzal, některé ne - včetně mě. Což je za mě tím pádem, bohužel, zásadní palec dolů.",
+        "threshold": 0.2,
+        "user_comment": "Hodnocení spíše negativní. Recenzent udělil 3 hvězdy.",
+        "date": "2026-05-05T18:54:03.025Z"
+    },
+    {
+        "contributions": [
+            {
+                "weight": -0.426,
+                "word": "chci"
+            },
+            {
+                "weight": -0.9014,
+                "word": "mne"
+            },
+            {
+                "weight": -0.539,
+                "word": "takže"
+            },
+            {
+                "weight": 0.5041,
+                "word": "svým"
+            },
+            {
+                "weight": 0.9652,
+                "word": "filmem"
+            },
+            {
+                "weight": 0.0714,
+                "word": "hrdiny"
+            },
+            {
+                "weight": -0.9014,
+                "word": "mne"
+            },
+            {
+                "weight": -0.5373,
+                "word": "neboť"
+            },
+            {
+                "weight": 0.4658,
+                "word": "měl"
+            },
+            {
+                "weight": -2.5491,
+                "word": "ale"
+            },
+            {
+                "weight": 0.4781,
+                "word": "roku"
+            }
+        ],
+        "raw_score": -3.8467,
+        "sentiment": "Negativní",
+        "text": "Chci si umět užívat žvota jako James Hunt a přitom být životním perfekcionistou jako Niki Lauda. Jenže na druhou stranu se nechci uchlastat k smrti jako James Hunt a plápolat jako Niki Lauda mne rovněž neláká. Takže vezmu zavděk svým obyčejným životem, který jsem si zpříjemnil skvělým filmem s burácejícími motory, sexuálními výstřelky a neustálým špičkováním mezi hlavními hrdiny. Jen pro mne bylo poněkud obtížné udržet se v napětí, neboť si sice nepamatuji, co jsem měl včera k obědu ani kolik mám koupit rohlíků, ale sezónu formule 1 z roku 1976 se mi dosud z paměti vymazat nepodařilo.",
+        "threshold": 0.2,
+        "user_comment": "Mám pocit, že hodnocení bylo spíše pozitivní než negativní, navíc v případě této recenze byly uděleny 4 hvězdičky z pěti.",
+        "date": "2026-05-05T18:07:41.100Z"
+    }
+]

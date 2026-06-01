@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perceptron Sentiment Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Perceptron <span>Analýza sentimentu</span></h1>
+            <p class="subtitle">Vizualizace procesu učení modelu Bag-of-Words na datech z ČSFD.</p>
+        </header>
+
+        <main>
+            <div class="grid">
+                <!-- Přehled dat -->
+                <section class="card stat-card">
+                    <h2>Statistiky Datasetu</h2>
+                    <div class="stats-grid" id="stats-container">
+                        <div class="stat-box"><span class="label">Trénovací vzory</span><span class="value"
+                                id="s-train">-</span></div>
+                        <div class="stat-box"><span class="label">Testovací vzory</span><span class="value"
+                                id="s-test">-</span></div>
+                        <div class="stat-box"><span class="label">Slovník (počet vstupů)</span><span class="value"
+                                id="s-vocab">-</span></div>
+                        <div class="stat-box"><span class="label">Přesnost (Test set)</span><span
+                                class="value highlight" id="s-acc">-</span></div>
+                    </div>
+                </section>
+
+                <!-- Historie učení -->
+                <section class="card chart-card">
+                    <h2>Průběh učení (Chyby v čase)</h2>
+                    <div class="chart-container">
+                        <canvas id="historyChart"></canvas>
+                    </div>
+                </section>
+
+                <!-- Nejdůležitější slova (Vysvětlitelnost) -->
+                <section class="card words-card full-width">
+                    <h2>Pohled do mozku: Naučené váhy</h2>
+                    <p class="desc">Která slova mají největší vliv na výsledek? (Čím vyšší váha, tím silnější signál)
+                    </p>
+                    <div class="words-split">
+                        <div class="word-list pos-list">
+                            <h3>Nejpozitivnější slova</h3>
+                            <ul id="list-pos"></ul>
+                        </div>
+                        <div class="word-list neg-list">
+                            <h3>Nejnegativnější slova</h3>
+                            <ul id="list-neg"></ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Interaktivní predikce -->
+                <section class="card predict-card full-width">
+                    <h2>Živá Klasifikace</h2>
+                    <div class="predict-split">
+                        <div class="predict-form">
+                            <textarea id="predict-input" rows="4"
+                                placeholder="Zadejte vlastní recenzi nebo libovolný text..."></textarea>
+                            <button id="predict-btn">Vyhodnotit sentiment</button>
+
+                            <div id="predict-result" class="result-box hidden">
+                                <h3>Výsledek: <span id="r-sentiment"></span></h3>
+                                <p>Skóre vnitřního potenciálu: <span id="r-score"></span></p>
+                                <p>Práh (Theta): <span id="r-theta"></span></p>
+
+                                <h4>Proč se takto rozhodl? (Příspěvky slov z věty):</h4>
+                                <div id="r-contributions" class="contributions-box"></div>
+
+                                <div class="save-evaluation-box">
+                                    <h4>Uložit toto vyhodnocení</h4>
+                                    <textarea id="save-comment" rows="2"
+                                        placeholder="Váš komentář (proč model selhal, co je zde zajímavé...)"></textarea>
+                                    <button id="save-btn" class="btn-secondary">Uložit do anotačního deníku</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="predict-history">
+                            <h3>Poslední hledání</h3>
+                            <ul id="history-list">
+                                <!-- Zde se plní historie z API -->
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Uložená hodnocení -->
+                <section class="card full-width">
+                    <h2>Uložená hodnocení s komentářem (Anotační deník)</h2>
+                    <div id="saved-evaluations-list" class="saved-grid">
+                        <!-- Zde se vykreslí uložená data z API -->
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer>
+            <p>Vytvořeno pro předmět Softcomputing. Heczko Adam </p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+
+</html>
